@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas Works · Microfactory</title>
+<meta name="description" content="Walk a 3D small factory, compare machine budgets and explore a vacuum cleaner one part at a time.">
+<meta name="theme-color" content="#fcfcfd">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="links.css"><link rel="stylesheet" href="works.css"><script>if(/^#(index|factory|part|fit|vacuum)$/.test(location.hash))location.replace("bench.html"+location.search+location.hash)</script><link rel="stylesheet" href="experience.css"></head>
+<body>
+<header id="top">
+<button class="wordmark" data-do="index" aria-label="Atlas Works project index"><img src="mark.svg" alt="" width="34" height="34">Atlas Works<i data-i="down"></i></button>
+<nav class="projects" aria-label="Project"><a href="./"><i data-i="factory"></i>My workshop</a><button aria-current="page" data-do="floor">Tour</button><a href="room.html"><i data-i="house"></i>Room<span class="builder"> builder</span></a><a href="bench.html#vacuum"><i data-i="fan"></i>Vacuum</a><a href="fridge/"><i data-i="fridge"></i>Fridge</a><a href="parts.html">Parts</a><a href="shop.html" class="buy">Shop</a></nav>
+<div class="utilities"><button data-do="index" class="soft square" title="All projects" aria-label="All projects"><i data-i="grid"></i></button><button class="solid" id="present" data-do="tour"><i data-i="play"></i>Present</button></div>
+</header>
+<main>
+<section id="studio" aria-label="3D workspace">
+<div id="stage"><canvas id="render" aria-label="Drag to orbit the model, pinch to zoom or select an object" tabindex="0"></canvas><svg id="dims" aria-hidden="true"></svg><div id="labels"></div></div>
+<div class="hud"><div id="sceneTitle"></div><div id="modes" role="group" aria-label="View"></div></div>
+<div id="inspection"><button data-do="detail" id="detailMode">Close-up</button><span id="caption"></span><button data-do="piece" id="returnStudy" hidden>Show all</button></div>
+<div id="pull" hidden class="motion"></div>
+<div class="tools" id="tools">
+<div id="lefttools"><div class="toolgroup">
+<button data-do="tags" aria-label="Show labels and dimensions" title="Labels and dimensions" aria-pressed="true"><i data-i="tag"></i></button>
+<button data-do="reset" aria-label="Reset view" title="Reset view"><i data-i="reset"></i></button>
+<button data-do="expand" aria-label="Expand viewer" title="Expand viewer"><i data-i="expand"></i></button></div></div>
+<div id="hint" class="row"><i data-i="orbit"></i><span id="help">Drag to orbit · Select a station</span></div>
+<div class="toolgroup"><button data-do="minus" aria-label="Zoom out" title="Zoom out"><i data-i="minus"></i></button><button data-do="plus" aria-label="Zoom in" title="Zoom in"><i data-i="plus"></i></button></div>
+</div>
+</section>
+<aside><nav id="tabs" aria-label="Inspector"></nav><div id="scroll"><div id="panel"></div></div><div id="sticky"></div></aside>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button data-do="close" class="square soft" aria-label="Close"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<noscript>Enable JavaScript to explore Atlas Works.</noscript>
+<script src="works.js" type="module"></script>
+</body></html>

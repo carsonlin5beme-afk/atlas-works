@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atlas Works · Part history</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="parts.css">
+<link rel="stylesheet" href="experience.css"></head>
+<body class="lab">
+<header id="top">
+<a class="wordmark" href="./bench.html#index"><img src="mark.svg" alt="" width="34" height="34">Atlas Works<i data-i="down"></i></a>
+<nav class="projects" aria-label="Projects"><a href="./"><i data-i="factory"></i>Microfactory</a><a href="./bench.html#vacuum"><i data-i="fan"></i>Vacuum</a><a href="fridge/"><i data-i="fridge"></i>Refrigerator</a><a href="parts.html" aria-current="page"><i data-i="history"></i>Parts</a></nav>
+<div class="utilities"><button type="button" class="outline" data-act="files"><i data-i="book"></i>Part files</button></div>
+</header>
+<main>
+<section id="studio" aria-label="Part demonstration">
+<div id="stage"><canvas id="render" tabindex="0" aria-label="Orbit to inspect the part. Drag the insert up or down to separate it."></canvas><svg id="dims" aria-hidden="true"></svg><div id="labels"></div></div>
+<div class="hud"><div id="sceneTitle"></div><div id="modes" role="group" aria-label="Display mode"></div></div>
+<div id="legend" hidden></div>
+<div id="evidence" hidden><button id="photoTarget" aria-label="Mark contact on photo"><img id="bench" alt="Bench photo for this trial"><span id="spot" hidden></span></button></div>
+<div class="labBottom">
+<div class="labControls">
+<div class="toolgroup"><button data-act="dim" aria-pressed="true" aria-label="Toggle dimensions" title="Dimensions"><i data-i="tag"></i></button><button data-act="reset" title="Reset view" aria-label="Reset view"><i data-i="reset"></i></button></div>
+<div class="motion" id="lift"></div>
+<div class="toolgroup"><button data-act="minus" aria-label="Zoom out"><i data-i="minus"></i></button><button data-act="plus" aria-label="Zoom in"><i data-i="plus"></i></button></div>
+</div>
+<div id="photoHelp" hidden></div>
+<div id="rail" aria-label="Part revisions"></div></div>
+</section>
+<aside><nav id="tabs" aria-label="Part inspector"><button data-act="history"><i data-i="history"></i>Part history</button><button data-act="trials"><i data-i="tool"></i>Fit trials<span id="count"></span></button></nav>
+<div id="scroll"><div id="panel"></div></div><div id="sticky"></div></aside>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button data-act="close" class="soft square" aria-label="Close"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<input id="attach" type="file" accept="image/*" hidden><input id="import" type="file" accept="application/json,.json" hidden>
+<script type="module" src="parts.js"></script>
+</body></html>

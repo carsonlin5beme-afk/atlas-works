@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside the workshop · Atlas Works</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="changes.css">
+<style>
+body{background:#f9f8f3;color:#1f3530}.checks{background:#1e3935}.wordmark{display:flex}#gallery a{background:#ece9de}#gallery a>div{padding-top:16px}#gallery canvas{filter:none;background:#dcdacb}
+#gallery a:nth-child(2){background:#ecdbc2}#gallery a:last-child{background:#203835;color:#ffedc9}.intro{max-width:760px}.example{margin:34px 0 22px;max-width:850px}.example p{font-size:1.05rem}.example a{color:#166455}
+#gallery a:hover{box-shadow:0 0 0 2px #5b816c}.checks p{max-width:840px}.checks strong{color:#ffe0a3}#gallery b{font-size:1.09rem}
+@media(max-width:630px){#gallery{display:flex;overflow:auto;scroll-snap-type:x mandatory;gap:14px;padding:3px 2px 14px}#gallery a{min-width:86%;scroll-snap-align:start}#gallery a>div{padding:12px}nav{flex-wrap:wrap;gap:16px}nav a{font-size:.89rem}}
+</style></head>
+<body><header><a class="wordmark" href="./"><img src="mark.svg" alt="" width="33" height="33">Atlas Works</a><a class="solid cta" href="./">Open workshop</a></header>
+<article>
+<div class="kicker">Studio release 04 &nbsp; / &nbsp; Design review</div>
+<h1>Start at the doorway.</h1>
+<p class="intro">Walk through a 480 ft² studio, lift a kit from its shelf and follow a plywood cabinet through production. Select a view to open that lighting scene in your own plan.</p>
+<div class="compare" id="gallery">
+<a href="./?light=day#walk"><canvas data-mood="day" aria-label="Daylight entering the studio"></canvas><div><b>Daylight</b><small>Clerestory glazing · oak</small></div></a>
+<a href="./?light=dusk#walk"><canvas data-mood="dusk" aria-label="The desk and project wall at sunset"></canvas><div><b>Golden hour</b><small>Warm light · bronze inlays</small></div></a>
+<a href="./?light=night#walk"><canvas data-mood="night" aria-label="Stock at standing height under warm task lighting"></canvas><div><b>Evening</b><small>Task lighting · deep green</small></div></a>
+</div>
+<div class="example"><h2>Where should the rack go?</h2><p>With a 2 ft travel width, the sample cabinet takes <b>86 ft</b> of walking. Moving the rack closer to assembly saves half a foot per pick but makes the whole trip <b>87 ft</b>. The best of 157 tested placements brings the full route to <b>81 ft</b>. At twenty identical trips that saves 100 ft. Check staging and feed space before accepting the move.</p>
+<p><a href="./#flow">Try the route search</a> or <a href="./#storage">compare a single pick</a>. Your results follow the current plan.</p></div>
+<div class="checks"><div class="kicker">Example workday &nbsp; / &nbsp; 8 kW solar · 13.5 kWh storage</div>
+<div class="numbers"><div><strong>36.03 kWh</strong><small>Shop demand</small></div><div><strong>6.14 kW</strong><small>Peak hourly average</small></div><div><strong>2.23 kWh</strong><small>Grid import</small></div></div>
+<p>The mill averages 1.6 kW for two hours, using 3.20 kWh. Its share comes to 2.443 kWh from direct solar, 0.124 from storage and 0.633 from the grid. The estimate divides the hourly supply among simultaneous loads in proportion to their demand.</p></div>
+<nav><a href="#upgrades">15 upgrades</a><a href="#optimizations">15 optimizations</a><a href="#evidence">Test results</a></nav>
+<div class="columns"><section id="upgrades"><h2>15 upgrades</h2><p>Ranked by their effect on a real planning decision.</p><ol><li><h3><a href="./#walk">Walk at your own eye height</a></h3><p>Enter at 64 inches or change your eye line. Check the view toward the desk, bench and stock before committing floor space.</p></li>
+<li><h3><a href="./#layout">Lay out the full room</a></h3><p>Start with an 8 × 10 ft garage, the 24 × 20 ft studio or an empty floor. Add equipment, drag it in three-inch steps and turn it in place.</p></li>
+<li><h3><a href="./#layout">Check the approach</a></h3><p>Compare a person with a wider cart. The plan checks reachable fronts, the entry and actual modeled bounds including the chair.</p></li>
+<li><h3><a href="./#flow">Follow the part</a></h3><p>Trace the trip from entrance to drawing, stock, cutting, machining, inspection and back. Select any stop to stand beside that tool.</p></li>
+<li><h3><a href="./#flow">Test a proposed move</a></h3><p>Move one station in a bounded search. Preview the changed route and distance before applying it. Undo returns to the earlier layout.</p></li>
+<li><h3><a href="./#storage">Design the storage corner</a></h3><p>Choose a corner, size the rack and place three to six tiers. Each row can move independently within the available gaps.</p></li>
+<li><h3><a href="./#storage">Pick the right kit</a></h3><p>Tap a 3D bin, name its contents and assign a station. Stock thresholds flag shortages. Compare a short pick with a short overall route.</p></li>
+<li><h3><a href="./#storage">Check reach</a></h3><p>Sort heavy kits to lower tiers, group frequent picks near 39 inches and swap any two bins. Check high placements against your own eye line.</p></li>
+<li><h3><a href="./#materials">See what the shop can make</a></h3><p>Eight projects connect sample materials with tools and support systems. See the cost of a missing step or open the relevant demonstration.</p></li>
+<li><h3><a href="./#materials">Try your part dimensions</a></h3><p>Edit X, Y and Z. Compare six print orientations, preserve sheet thickness for routing and flag fixtures or turning limits that need review.</p></li>
+<li><h3><a href="./#power">Trace power to the floor</a></h3><p>Play a day or select one hour. Follow direct solar, battery discharge and grid imports to active stations. Unused solar is counted separately.</p></li>
+<li><h3><a href="./#power">Inspect individual consumption</a></h3><p>Edit kW, start time and hours on a load. The 24-hour total follows the energy mix at each hour and the grid rate you choose.</p></li>
+<li><h3><a href="./#layout">Keep the budget in view</a></h3><p>Four live numbers stay alongside the model. Tap the remaining budget to see equipment, site allowances, startup, solar and battery costs.</p></li>
+<li><h3><a href="./#walk">Set the atmosphere</a></h3><p>Compare oak and walnut, three lighting scenes and a wall study that follows the selected project. Select the framed study in Walk to open Make.</p></li>
+<li><h3><a href="./#layout">Take your plan with you</a></h3><p>Use Plan file to export a reloadable JSON design and CSV with positions, tiers, bin counts, allowances, energy and route lengths.</p></li></ol></section>
+<section id="optimizations"><h2>15 optimizations</h2><p>Ranked by expected value for an interactive session.</p><ol><li><h3>Keep equipment in memory</h3><p>A move updates position and rotation. The default placement test retained all eleven station objects, including their mesh buffers.</p></li>
+<li><h3>Isolate architectural changes</h3><p>The room skin has its own lifetime. Switching lighting or wall finish leaves tool geometry intact. The selected project drawing updates independently.</p></li>
+<li><h3>Share surface materials</h3><p>Equivalent solid finishes inside each component reuse a material. Transparent panels, maps and signal lights stay independent.</p></li>
+<li><h3>Draw the floor in one surface</h3><p>Tile joints, brass marks, stone grain and pools of light share a capped floor texture. A larger room does not require one mesh per tile.</p></li>
+<li><h3>Reject distant picks early</h3><p>A ray tests a station box before detailed geometry. The extending rack gets its own test so a selected bin stays clickable.</p></li>
+<li><h3>Reuse projection buffers</h3><p>The perspective renderer clips near the camera with a fixed four-vertex workspace. It reuses screen depth and color buffers across frames.</p></li>
+<li><h3>Batch a drag into one edit</h3><p>Pointer movement previews one transform per display frame. Release commits one history entry and updates storage once.</p></li>
+<li><h3>Separate circulation and power</h3><p>Changing a tariff, quote or bin name leaves the route graph alone. Moving furniture leaves the hourly power calculation alone.</p></li>
+<li><h3>Use compact travel grids</h3><p>Occupancy, parent links and the search queue use typed arrays. One flood from the entry checks every station before route legs are traced.</p></li>
+<li><h3>Discard blocked proposals early</h3><p>The layout search rejects room, doorway and machine collisions before evaluating travel. It runs on request and moves just one station.</p></li>
+<li><h3>Precompute daylight</h3><p>The 24 normalized daylight factors are computed once and reused across panel, month and shift comparisons.</p></li>
+<li><h3>Build the daily load list once</h3><p>Each job populates its active hours in a single pass. The model no longer looks up every station repeatedly for every hour.</p></li>
+<li><h3>Reuse the last shift search</h3><p>The reference simulator retains a matching schedule comparison for the Apply action. Editing a quote does not invalidate the dispatch model.</p></li>
+<li><h3>Animate power separately</h3><p>A lightweight vector layer runs the source and route animations. Scrubbing changes the hour, supply graph and labels without reassembling the workshop.</p></li>
+<li><h3>Share power display parts</h3><p>The reference model reuses pulse geometry and moves markers in place. Battery indicators change color only when the simulated hour changes.</p></li></ol></section></div>
+<footer id="evidence"><h2>What we verified</h2><p>In the default cutaway, 1,138 visible meshes use 240 distinct materials. The test checked object reuse after a move, four station orientations, both large printers, all twenty shelf-count and height combinations, six travel widths and 360 daily energy scenarios. These are correctness checks. Frame rates and memory use depend on the device.</p>
+<h3>Before building</h3><p>This planning model covers a rectangular room with fixed openings, an illustrative specialist bay and a half-foot walking grid. Confirm actual dimensions, doors, service space, power, extraction, process separation and egress with qualified professionals. Material fit is preliminary. The lighting preview does not measure illuminance. Prices and duty cycles are editable estimates.</p>
+<p><a href="factory.html#stages">Review purchase stages</a> · <a href="factory.html#energy">Explore solar assumptions</a> · <a href="changes.html">Earlier studio release</a></p>
+<a class="solid cta" href="./">Build your workshop</a></footer></article><script type="module" src="update.js"></script>
+</body></html>

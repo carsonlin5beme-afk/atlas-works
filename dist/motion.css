@@ -1,0 +1,13 @@
+.motion{position:absolute;z-index:2;left:50%;transform:translateX(-50%);bottom:18px;display:flex;align-items:center;gap:12px;padding:6px 13px 6px 7px;width:min(388px,calc(100% - 44px));height:51px;border:1px solid #cad4dd;background:#ffffffef;border-radius:15px;box-shadow:0 4px 15px #22354612;--hot-motion:#f45017}
+.motion button{border-radius:10px;background:#20262d;color:white;min-height:36px;width:36px;flex-shrink:0;padding:0;display:flex;align-items:center;justify-content:center}
+.motion button:hover{background:#394756}.motion label{display:flex;align-items:center;gap:13px;min-width:0;flex:1;font-size:.89rem;white-space:nowrap;font-weight:700}
+.motion input[type="range"]{touch-action:pan-y;display:block;flex:1;width:100%;min-width:55px;cursor:ew-resize;appearance:none;padding:0;height:36px;margin:0;background:linear-gradient(to right,var(--hot-motion) var(--progress),#d7dee3 var(--progress)) center/100% 5px no-repeat}
+.motion input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:var(--hot-motion);border:2px solid white;box-shadow:0 0 0 1px #13294721,0 2px 8px #15243725}
+.motion input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--hot-motion);border:2px solid white}
+.motion output{font: .84rem Mono,monospace;display:block;color:#4b5965;text-align:right;width:36px;flex-shrink:0}
+@media(max-width:800px){.motion{bottom:9px;width:min(370px,calc(100% - 24px));height:45px;padding:5px 10px 5px 5px;gap:9px}.motion label{gap:10px;font-size:.86rem}.motion button{min-height:33px;width:33px}.motion output{font-size:.79rem}}
+.motion{container-type:inline-size;gap:9px}
+.motion .rate,#shelves .rate{font:600 .77rem/1 system-ui,sans-serif;letter-spacing:-.04em;background:#edf1f4;color:#273b4b;width:42px;border-radius:7px;min-height:31px}
+.motion .rate:hover,#shelves .rate:hover{background:#d9e3ed}
+@container (max-width:290px){.motion label span,#shelves label>span{display:none}}
+@container (max-width:204px){.motion output{display:none}.motion input[type=range]{min-width:24px}.motion .rate{width:37px}}

@@ -1,0 +1,67 @@
+#viewButton{display:inline-flex;align-items:center;min-height:36px;gap:6px;padding:6px 10px;border:1px solid #d8dfe4;border-radius:10px;color:#30414c;background:white;font:700 14px/1.3 Man,DM,Arial,sans-serif}
+#viewButton svg:first-child{color:#d94814}
+#viewButton[aria-expanded=true],#viewButton:hover{background:#f0f4f6}
+#viewDeck{position:fixed;inset:var(--deck-y,60px) 20px auto auto;z-index:120;width:350px;max-width:min(calc(100vw - 16px),calc(100% - 16px));max-height:calc(100dvh - var(--deck-y,60px) - 12px);overflow:auto;padding:16px 18px;border:1px solid #ced7de;border-radius:18px;background:#fff;color:#172530;box-shadow:0 8px 42px #192e4626,0 2px 8px #192e4610;font:14px/1.35 Man,DM,Arial,sans-serif;overscroll-behavior:contain}
+#viewDeck [hidden],#viewDeck[hidden]{display:none!important}
+#viewDeck button{color:#2a3b48;min-height:35px;padding:5px;border-radius:8px;background:#f2f5f7;font:700 14px/1.3 Man,DM,Arial,sans-serif;text-align:center;letter-spacing:-.15px}
+#viewDeck button:hover{background:#e7edf1}
+#viewDeck button:disabled{opacity:.48}
+#viewDeck .deck-top,#viewDeck .deck-label,#viewDeck .deck-end{display:flex;justify-content:space-between;align-items:center}
+#viewDeck .deck-top b{font-size:19px;letter-spacing:-.7px}
+#viewDeck .deck-top button{border-radius:50%;width:33px;min-height:33px}
+#viewDeck .deck-label{font:700 12px/1.4 Man,DM,sans-serif;letter-spacing:.055em;text-transform:uppercase;color:#556677;margin:14px 0 8px}
+#viewDeck .deck-label button{margin:-5px 0;min-height:30px;font-size:13px;padding:3px 8px;color:#435466;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#viewDeck .looks,#viewDeck .views-grid,#viewDeck .deck-actions,#viewDeck .deck-switch{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+#viewDeck .views-grid{grid-template-columns:repeat(4,1fr)}
+#viewDeck .deck-actions{margin-top:7px}
+#viewDeck .looks button{display:flex;flex-direction:column;gap:5px;background:white;padding:3px 3px 6px;border:1px solid #d2dce2;border-radius:10px}
+#viewDeck .looks svg{border-radius:6px;max-height:60px}
+#viewDeck .looks [aria-pressed=true]{border-color:#d5460e;box-shadow:0 0 0 1px #e2460b}
+#viewDeck .deck-actions [aria-pressed=true]{background:#21313c;color:white}
+#viewDeck .deck-switch{grid-template-columns:1fr 1fr}
+#viewDeck .deck-switch button{display:flex;justify-content:space-between;padding:6px 10px}
+#viewDeck .deck-switch i{display:inline-block;width:32px;height:20px;background:#acb7c0;border-radius:15px;padding:3px}
+#viewDeck .deck-switch i:before{display:block;content:"";width:14px;height:14px;border-radius:50%;background:white;box-shadow:0 1px 2px #0002}
+#viewDeck .deck-switch [aria-pressed=true] i{background:#167967}
+#viewDeck .deck-switch [aria-pressed=true] i:before{margin-left:auto}
+#viewDeck p,#viewDeck #markNote:not(:empty){font-size:12px;margin:7px 0 0;color:#536470}
+#viewDeck .deck-end{border-top:1px solid #e5eaef;margin-top:14px;padding-top:13px;font-size:12px;color:#576572}
+#viewDeck a{display:inline-flex;align-items:center;gap:4px;color:#203847;font-weight:700;text-underline-offset:3px}
+:root[data-look=blueprint] #studio{background-color:#102f4f;background-image:linear-gradient(#86d6ff10 1px,transparent 1px),linear-gradient(90deg,#86d6ff10 1px,transparent 1px),linear-gradient(#9adbff17 1px,transparent 1px),linear-gradient(90deg,#9adbff17 1px,transparent 1px),radial-gradient(ellipse at 47% 42%,#1b4b72,#081d36);background-size:20px 20px,20px 20px,100px 100px,100px 100px,cover}
+:root[data-look=blueprint] #sceneTitle,:root[data-look=blueprint] #hint{color:#effaff;background:transparent;box-shadow:none}
+:root[data-look=blueprint] :is(.zoomed,.focusView) #sceneTitle,:root[data-look=blueprint] :is(.zoomed,.focusView) #hint{background:#0c2541ea}
+:root[data-look=blueprint] #sceneTitle p{color:#c5eafa}
+:root[data-look=blueprint] #dims :is(.pointer,path){stroke:#bceafb}
+:root[data-look=blueprint] #dims rect{fill:#0c2944}
+:root[data-look=blueprint] #dims text{fill:#d3f1ff}
+:root[data-look=blueprint] :is(#render,#three){filter:drop-shadow(0 0 1px #c5f6ff) drop-shadow(0 8px 12px #03172e80)}
+:root[data-look=blueprint] #viewButton svg:first-child{color:#247dbc}
+:root[data-look=model] #studio{background:radial-gradient(ellipse at 50% 31%,#fffcf2 4%,#f2e8d5 62%,#dacebc 100%)}
+:root[data-look=model] #sceneTitle h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;color:#433221}
+:root[data-look=model] #sceneTitle p,:root[data-look=model] #hint{color:#704e36}
+:root[data-look=model] :is(#render,#three){filter:drop-shadow(8px 18px 11px #6a381c32) drop-shadow(1px 3px 2px #5d341b15)}
+:root[data-look=model] #viewButton svg:first-child{color:#80522e}
+:root[data-look=model] #studio .pin:not(.pinpoint,.selected,:hover){background:#fffaf1;color:#49331e}
+:root[data-look=blueprint] #studio .pin:not(.pinpoint,.selected,:hover,.problem){background:#0a2645f5;color:#def7ff;border-color:#89d1f1}
+:root[data-look=blueprint] #readout #hint{color:#19362d;background:white}
+@media(min-width:801px) and (max-width:1285px){#viewButton>span,#viewButton svg:last-child{display:none}}
+@media(max-width:1250px){.utilities button[data-do=index]{display:none}}
+@media(min-width:801px) and (max-width:1150px){.projects svg{display:none}.projects a,.projects button{padding-inline:7px}}
+@media(max-width:800px){
+ #viewDeck{inset:auto 8px max(8px,env(safe-area-inset-bottom)) auto;max-height:min(51dvh,565px);padding:12px 15px}
+ #viewButton{padding:6px 8px}.utilities{gap:6px}
+ #viewDeck .deck-label{margin-top:10px}#viewDeck .deck-end{margin-top:9px;padding-top:9px}
+ #viewDeck .looks svg{max-height:50px}
+}
+@media(max-width:620px){#viewButton>span,#viewButton svg:last-child{display:none}.headend .return-link{display:none}}
+@media(max-width:365px){.wordmark i,#present>i{display:none!important}#top{padding-inline:10px}.utilities{gap:3px}.utilities .solid{padding-inline:9px}}
+@media(max-width:345px){#top .wordmark{font-size:1rem}#top .wordmark img{width:26px}.headend .linebutton i{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ #viewDeck:not([hidden]){animation:deck-in .18s ease-out}
+ @keyframes deck-in{from{opacity:0;transform:translateY(5px)}}
+}
+
+@media(min-width:771px) and (max-width:920px){.headend #save{display:none}.headend{gap:6px}}
+@media(min-width:621px) and (max-width:800px){.headend #viewButton span,.headend #viewButton svg:last-child{display:none}}
+
+@media(max-width:355px){#viewDeck button{font-size:13px}}

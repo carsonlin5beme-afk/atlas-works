@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas Works · Machine shop</title>
+<meta name="description" content="Choose workshop machines, compare seller prices with installed allowances, and find the tools needed for each project.">
+<meta name="theme-color" content="#173e36"><link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="market.css">
+</head>
+<body>
+<header id="top">
+<a class="wordmark" href="bench.html#index"><img src="mark.svg" alt="" width="34" height="34">Atlas Works</a>
+<nav class="projects" aria-label="Project"><a href="./">Workshop</a><a href="shop.html" aria-current="page">Shop</a><a href="factory.html">Machines</a><a href="build.html">Cart project</a><a href="fridge/">Fridge</a></nav>
+<div class="utilities"><button id="undo" data-do="undo" class="outline" disabled aria-label="Undo last change"><i data-i="history"></i><span>Undo</span></button><button class="solid" data-do="review"><i data-i="check"></i>Review <span id="count">0</span></button></div>
+</header>
+<main>
+<div id="left" class="rail">
+<section id="budgetCard">
+<div class="spread"><label for="budget">Budget · USD</label><button data-do="edit" aria-label="Edit budget"><i data-i="sliders"></i></button></div>
+<div class="amount"><span>$</span><b id="targetNumber" aria-hidden="true"></b><input type="number" id="budget" aria-label="Budget in dollars" inputmode="numeric" min="0" max="5000000" step="1" required></div>
+<div id="targets"><button data-do="budget:25000">$25k</button><button data-do="budget:100000">$100k</button><button data-do="budget:200000">$200k</button></div>
+<div class="track"><div id="fill"></div></div>
+<div id="remain">Remaining</div><output id="leftover" aria-live="polite">$0</output>
+<div id="breakdown"></div>
+<label class="option"><input type="checkbox" id="full">Include site, startup & power</label>
+</section>
+<button data-do="compare" class="link compareAll">Compare seller prices <i data-i="chev"></i></button>
+<section class="tray"><div class="spread"><h3>My list</h3><button data-do="clear" id="clear" class="link">Clear</button></div>
+<div id="picks"></div>
+<div class="trayActions"><button class="outline wide" data-do="load">Load my workshop</button><button class="link" data-do="csv"><i data-i="download"></i>Export list</button></div></section>
+</div>
+<section id="center">
+<div class="spread"><div><span class="eyebrow">Workshop planner</span><h1>Machine shop</h1></div>
+<div class="finder"><input type="search" placeholder="Find a machine" aria-label="Search machines" id="query"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg></div></div>
+<div id="mobile"><button data-do="settings"><span id="compact">Budget</span><i data-i="sliders"></i></button><button data-do="skills"><span id="miniCount"></span><i data-i="chev"></i></button><div id="miniMeters"></div></div>
+<nav id="filters" aria-label="Filter machines"></nav>
+<div id="listOptions" class="spread">
+<span id="result"></span><select id="sort" aria-label="Sort machines"><option value="featured">Featured</option><option value="gain">Most unlocks</option><option value="low">Price ↑</option><option value="high">Price ↓</option></select>
+</div>
+<div id="cards"></div>
+<footer>US planning estimates · December 2026. Listing references can change. Confirm final options, tax, delivery and site requirements with each supplier. <button class="link" data-do="about">How we price stations</button></footer>
+</section>
+<div id="right" class="rail">
+<div class="spread"><h2>Capabilities</h2><button class="info" aria-label="How progress works" data-do="about">?</button></div>
+<div id="opened"></div><div id="meters"></div>
+<div id="suggest"></div>
+<div class="railnote">Bars measure tools covered for the sample projects. Site readiness and training require separate review.</div>
+</div>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button data-do="close" aria-label="Close" class="square"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div><script type="module" src="market.js"></script>
+</body></html>

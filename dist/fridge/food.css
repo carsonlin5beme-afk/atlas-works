@@ -1,0 +1,83 @@
+#studio.dry{background:radial-gradient(#b19b734d .85px,transparent 1px),linear-gradient(133deg,#f9f5e9,#e3d7bc);background-size:19px 19px,auto}
+body #tabs{padding:0 12px}
+body #tabs button{padding-inline:8px}
+#panel .temp{background:#e1edef;color:#1a5258;font-size:.78rem;border-radius:30px;padding:6px 10px;min-height:32px}
+.aisles{display:grid;grid-template-columns:auto auto auto minmax(86px,1.2fr);gap:3px;margin:17px 0 10px;background:#ecf1ec;padding:4px;border-radius:13px}
+.aisles button{padding:4px 5px;min-height:38px;font-size:.83rem;color:#415349;white-space:nowrap}
+.aisles button[aria-pressed=true]{background:#1c453b;color:white}
+.aisles button[data-scope=dry][aria-pressed=true]{background:#815434}
+.foodRows button{display:flex;gap:12px;width:100%;text-align:left;padding:12px 4px;min-height:61px;border-radius:0;border-bottom:1px solid var(--edge)}
+.foodRows button i{width:11px;height:15px;flex:none;border-radius:1px 65%;transform:rotate(64deg)}
+.foodRows span,.batch button:first-child{display:grid;text-align:left;margin-right:auto;font-size:.96rem;gap:2px;line-height:1.2;justify-content:start}
+.foodRows small,.batch small{font-weight:400}
+.foodRows strong{font-size:.8rem;white-space:nowrap;padding:4px 7px;background:#eff3ea;color:#37553e;border-radius:7px}
+.foodRows b{font-size:1.2rem;color:#738e81}
+#panel .batch,.detail,.best,.dryInfo{border:1px solid #d6e5d3;border-radius:16px;background:linear-gradient(115deg,#eff6e3,#f4f8f1);margin-top:12px;padding:14px 16px}
+#panel .batch{display:flex;align-items:center;font-size:.85rem;gap:6px;padding:7px 10px;margin-bottom:4px}
+#panel .batch.soon{background:#fff0de;border-color:#f0dbc4}
+.batch button{padding:6px 5px}
+.batch .linebutton{font-size:.8rem}
+.batch span{margin-right:auto}
+.detail .kicker{margin:0}
+.detail .between button{min-height:29px;padding:0 6px;font-size:1.3rem}
+.detail h2{margin-top:3px}
+.detail .lifeline{display:flex;align-items:center;margin:10px 0;gap:9px;color:#355340;font-size:.8rem}
+.lifeline b{font-size:.96rem;padding:4px 9px;border-radius:7px;background:#d8edb9}
+#panel .detail p,.dryInfo p,.best p{font-size:.92rem;color:#30483f}
+.detail .dimensions{display:block;margin-top:9px}
+.detail .how{display:flex;justify-content:space-between;align-items:center;margin:2px 0 10px;gap:8px}
+#panel .how a,#panel .how button,.dryInfo button,.best button{font-size:.81rem;font-weight:700;padding:5px 0;color:#235f4f}
+#panel .how button{flex:none}
+.detail.warm,.dryInfo{background:linear-gradient(130deg,#f9f3e3,#fbf7ef);border-color:#e9dec5}
+.detail.warm .lifeline b{background:#f0dfb5}
+.detail .logform{margin-top:16px;border-top:1px solid #a5bf9f7d;padding-top:13px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px}
+.logform input{border:1px solid #bbcdb8;background:white;font:16px DM,Arial,sans-serif;width:100%;max-width:100%;height:43px;display:block;border-radius:9px;padding:7px;color:var(--ink);margin-top:6px}
+.logform button{min-height:43px}
+.morefood{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.morefood button{border:1px solid var(--edge);font-size:.83rem;min-height:37px;padding:6px 10px;border-radius:20px}
+.morefood button[aria-pressed=true]{background:#244337;color:white}
+.guideNote{margin-top:16px;color:#546c60;font-size:.83rem}
+.guideNote button,.guideNote a{padding:3px 0;min-height:29px;color:#254e43;font-size:.85rem;text-decoration:underline}
+#panel .unsafe{display:block;color:#843612;background:#ffebd6;padding:10px 12px;border-radius:8px;font-size:.84rem;margin:10px 0}
+.toShop{display:block;margin-top:14px;text-align:center;font-weight:700}
+#panel .best{background:#163d35;border-color:#163d35;color:white}
+.best .kicker,.best small{color:#cfefa6}
+.best p{color:#efefea;margin:5px 0;font-size:.85rem}
+.best button{color:#d9f5b4;min-height:32px}
+.best button:hover{background:#285b4c}
+.best b{font-size:1.15rem}
+#studio .views button{padding-inline:10px}
+@media(max-width:1100px){
+ #studio .views button{padding-inline:7px}
+ .foodRows button{gap:8px}
+ body #tabs button{padding-inline:6px}
+}
+@media(max-width:925px){
+ #studio .views button{font-size:.8rem;padding-inline:6px}
+ .headend #save{display:none}
+}
+@media(max-width:475px){
+ #studio .views button{font-size:.78rem;padding-inline:5px}
+ #studio .toolbar{left:6px;right:6px}
+ #studio .views button:has(i){padding-inline:5px}
+ #panel .aisles button{padding-inline:3px;font-size:.8rem}
+}
+@media(max-width:360px){
+ #studio .views button{font-size:.72rem;padding-inline:4px}
+ #panel .aisles button{font-size:.76rem}
+ body #tabs{padding:0 4px}
+ body #tabs button{font-size:.83rem;padding-inline:5px}
+ .foodRows button{gap:6px}
+ .foodRows span{font-size:.87rem}
+ .foodRows strong{padding:4px;font-size:.75rem}
+}
+
+@media(min-height:641px) and (max-width:770px){
+ html{--model-h:clamp(295px,45dvh,550px);scroll-padding-top:calc(var(--model-h) + 56px);scroll-padding-bottom:10px}
+ html body #studio{height:var(--model-h)}
+ html body #tabs{top:var(--model-h)}
+}
+@media(max-width:395px){#panel .aisles{grid-template-columns:1fr 1fr 1fr 1.55fr}}
+@media(min-width:771px) and (max-width:1040px){body .headend #save{display:none}}
+
+#panel .partWarning{display:block;margin:0 0 9px;color:#4a5233}

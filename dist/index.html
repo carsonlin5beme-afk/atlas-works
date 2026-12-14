@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas Works · Workshop planner</title>
+<meta name="theme-color" content="#fcfcfd"><meta name="description" content="Design a workshop in 3D. Walk your layout, organize bins and compare material, power and travel requirements.">
+<script>
+if(/^#(index|factory|part|fit|vacuum)$/.test(location.hash))location.replace('bench.html'+location.search+location.hash)
+else if(/^#(energy|stages|cad|bench|stock|prusa|saw|dust|router|mill|lathe|large|snow|finish)$/.test(location.hash))location.replace('factory.html'+location.search+location.hash)
+</script>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="experience.css"><link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<header id="top">
+<a class="wordmark" href="bench.html#index"><img src="mark.svg" alt="" width="34" height="34">Atlas Works</a>
+<nav class="projects" aria-label="Projects"><a href="./" aria-current="page"><i data-i="factory"></i>Workshop</a><a href="shop.html" class="buy">Shop</a><a href="factory.html">Tour</a><a href="room.html">Room</a><a href="bench.html#vacuum">Vacuum</a><a href="fridge/">Fridge</a><a href="parts.html">Parts</a></nav>
+<div class="utilities"><button data-a="files" class="solid"><i data-i="save"></i>Plan file</button></div>
+</header>
+<main>
+<section id="studio" aria-label="Workshop model">
+<div class="hud"><div id="sceneTitle"><h1>My workshop</h1><p id="caption"></p></div><div id="modes" role="group" aria-label="View"></div></div>
+<div id="stage">
+<canvas id="render" tabindex="0" aria-label="Workshop. Select a machine or drag to look around. Use W A S D to walk."></canvas>
+<div id="drawing" hidden></div><div id="labels"></div><div id="locator" hidden></div><div id="ruler"></div>
+<div id="pad" hidden></div><div id="walkinfo" hidden></div>
+</div>
+<div id="toolstrip"></div>
+<div id="summary"></div>
+</section>
+<aside><nav id="tabs" aria-label="Workshop tools"></nav><div id="scroll"><div id="panel"></div></div><div id="sticky"></div></aside>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button data-a="close" class="square soft" aria-label="Close"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+<input type="file" accept="application/json,.json" hidden id="upload">
+<div id="toast" role="status"></div>
+<noscript>Enable JavaScript to explore Atlas Works.</noscript>
+<script src="shop.js" type="module"></script>
+</body></html>
